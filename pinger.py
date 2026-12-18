@@ -29,10 +29,11 @@ URLS = [
     "https://tidesat-taquariantas.streamlit.app/",
     "https://tidesat-taquariantas2.streamlit.app/",
     "https://gnssir.streamlit.app/",
-    "https://tidesat-recife.streamlit.app/",
+    "https://tidesat-ufpe.streamlit.app/",
     "https://tidesat-caldeira.streamlit.app/",
     "https://tidesat-orlars.streamlit.app/",
-    "https://tidesat-novasantarita.streamlit.app/"
+    "https://tidesat-novasantarita.streamlit.app/",
+    "https://tidesat-arvut.streamlit.app/"
 ]
 
 def setup_stealth_driver():
